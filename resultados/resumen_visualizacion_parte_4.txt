@@ -1,0 +1,27 @@
+RESULTADOS - PARTE 4: VISUALIZACIÓN
+============================================================
+
+Fuente real simulada:
+x0 = 1.200000
+y0 = -0.800000
+z0 = -1.100000
+
+Fuente estimada por la Parte 3:
+x* = 1.200079
+y* = -0.776502
+z* = -1.138095
+
+Mapas de calor generados:
+z = -0.5000 | x_min = 1.2893 | y_min = -1.1006 | E_min = 0.007913921156
+z = -1.1000 | x_min = 1.2264 | y_min = -0.7862 | E_min = 0.000297321526
+z = -1.1381 | x_min = 1.1635 | y_min = -0.7862 | E_min = 0.000410208805
+z = -1.7000 | x_min = 1.0377 | y_min = -0.0314 | E_min = 0.007159893409
+
+Mejor corte según E_min(z):
+z = -1.126582
+x_min = 1.226415
+y_min = -0.786164
+E_min = 0.000279136118
+
+Interpretación breve:
+Los mapas de calor muestran que las regiones de menor error se concentran cerca de la fuente real y de la fuente estimada. En los cortes cercanos a la profundidad estimada, las curvas de nivel se cierran alrededor de la zona de mínimo, lo que permite visualizar la estabilidad de la solución obtenida.
